@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppProductos.Views.AgregarProductoPage"
+             Title="Agregar Producto"
+             BackgroundColor="#f2f2f2">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Agregar Nuevo Producto"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#333"/>
+
+            <Frame CornerRadius="12" Padding="15" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+
+                    <Entry x:Name="entryNombre"
+               Placeholder="Nombre del producto"
+               BackgroundColor="#e6f0ff"
+               TextColor="Black"
+               HeightRequest="45"
+               FontSize="16" />
+
+                    <Editor x:Name="entryDescripcion"
+                Placeholder="Descripción"
+                AutoSize="TextChanges"
+                BackgroundColor="#e6f0ff"
+                TextColor="Black"
+                HeightRequest="80"
+                FontSize="16" />
+
+                    <Entry x:Name="entryPrecio"
+               Placeholder="Precio"
+               Keyboard="Numeric"
+               BackgroundColor="#e6f0ff"
+               TextColor="Black"
+               HeightRequest="45"
+               FontSize="16" />
+
+                    <Entry x:Name="entryStock"
+               Placeholder="Stock"
+               Keyboard="Numeric"
+               BackgroundColor="#e6f0ff"
+               TextColor="Black"
+               HeightRequest="45"
+               FontSize="16" />
+
+                    <Button Text="📷 Tomar Foto"
+                Clicked="OnTomarFotoClicked"
+                BackgroundColor="#5a9bd4"
+                TextColor="White"
+                CornerRadius="8"
+                FontAttributes="Bold"
+                FontSize="16" />
+
+                    <Image x:Name="imgProducto"
+               HeightRequest="180"
+               Aspect="AspectFill"
+               Margin="0,10,0,0"
+               BackgroundColor="#d9d9d9"
+               />
+
+                    <Button Text="💾 Guardar Producto"
+                Clicked="OnGuardarClicked"
+                BackgroundColor="#28a745"
+                TextColor="White"
+                CornerRadius="8"
+                FontAttributes="Bold"
+                FontSize="16" />
+
+                    <Button Text="📋 Ver Productos"
+                Clicked="OnListarClicked"
+                BackgroundColor="#007bff"
+                TextColor="White"
+                CornerRadius="8"
+                FontAttributes="Bold"
+                FontSize="16" />
+
+                    <Label x:Name="lblMensaje"
+               TextColor="Green"
+               FontAttributes="Bold"
+               FontSize="16"
+               HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+
+            
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

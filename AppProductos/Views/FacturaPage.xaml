@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppProductos.Views.FacturaPage"
+             Title="Factura"
+             BackgroundColor="#f2f2f2">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="🧾 Resumen de Compra"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#333"/>
+
+            <Frame BackgroundColor="White"
+                   CornerRadius="12"
+                   Padding="15"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Image x:Name="imgProducto"
+                           HeightRequest="180"
+                           Aspect="AspectFill"
+                           BackgroundColor="#e0e0e0" />
+
+                    <Label x:Name="lblNombre"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="#222" />
+
+                    <Label x:Name="lblDescripcion"
+                           FontSize="14"
+                           TextColor="#555" />
+
+                    <Label x:Name="lblPrecio"
+                           FontSize="14"
+                           TextColor="#444" />
+
+                    <Label x:Name="lblStock"
+                           FontSize="14"
+                           TextColor="#444" />
+
+                    <Entry x:Name="entryCantidad"
+                           Placeholder="Cantidad a comprar"
+                           Keyboard="Numeric"
+                           BackgroundColor="#f0f0f0"
+                           HeightRequest="40"
+                            />
+
+                    <Label x:Name="lblSubtotal"
+                           FontSize="16"
+                           TextColor="#007aff" />
+
+                    <Label x:Name="lblTotal"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#28a745" />
+
+                    <Button Text="🧮 Calcular Total"
+                            Clicked="OnCalcularClicked"
+                            BackgroundColor="#007aff"
+                            TextColor="White"
+                            CornerRadius="8" />
+
+                    <Button Text="✅ Confirmar Compra"
+                            Clicked="OnConfirmarClicked"
+                            BackgroundColor="#28a745"
+                            TextColor="White"
+                            CornerRadius="8" />
+
+                    <Label x:Name="lblMensaje"
+                           FontAttributes="Italic"
+                           HorizontalOptions="Center"
+                           TextColor="#cc0000" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
